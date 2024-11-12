@@ -1,7 +1,7 @@
 | - | UC-01: Gerenciar Usuários do Sistema |
 | - | ------------------------------------ |
 | Função | Permitir que o usuário master gerencie as permissões e configure os acessos de outros operadores ao sistema de controle |
-| Atores | Usuário Master, Operador |
+| Atores | Usuário Master, Controlador|
 | Pré-condição | O usuário master está autenticado no sistema |
 | Fluxo principal | 1. O usuário master acessa a interface de gerenciamento de usuários.<br>2. Cria, edita, ou remove usuários.<br>3. Define os níveis de autorização.
 | Pós-condição | Usuários atualizados e com acesso adequado |
